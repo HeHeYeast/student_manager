@@ -1,0 +1,18 @@
+[2025-12-15 19:52:39] Insert Success: Student: Alice id: 1001 age: 20 grade: 88.50 class: 1
+[2025-12-15 19:52:39] Insert Success: Student: Bob id: 1002 age: 19 grade: 92.00 class: 2
+[2025-12-15 19:52:39] Insert Success: Student: Charlie id: 1003 age: 21 grade: 75.00 class: 1
+[2025-12-15 19:52:39] Insert Success: Student: David id: 1004 age: 20 grade: 85.00 class: 3
+[2025-12-15 19:52:39] Insert Success: Student: Eve id: 1005 age: 19 grade: 95.00 class: 2
+[2025-12-15 19:52:39] Delete 0students.
+[2025-12-15 19:53:32] Insert Success: Student: Alice id: 1001 age: 20 grade: 88.50 class: 1
+[2025-12-15 19:53:32] Insert Success: Student: Bob id: 1002 age: 19 grade: 92.00 class: 2
+[2025-12-15 19:53:32] Insert Success: Student: Charlie id: 1003 age: 21 grade: 75.00 class: 1
+[2025-12-15 19:53:32] Insert Success: Student: David id: 1004 age: 20 grade: 85.00 class: 3
+[2025-12-15 19:53:32] Insert Success: Student: Eve id: 1005 age: 19 grade: 95.00 class: 2
+[2025-12-15 19:53:32] Delete 0 students.
+[2025-12-15 19:54:25] Insert Success: Student: Alice id: 1001 age: 20 grade: 88.50 class: 1
+[2025-12-15 19:54:25] Insert Success: Student: Bob id: 1002 age: 19 grade: 92.00 class: 2
+[2025-12-15 19:54:25] Insert Success: Student: Charlie id: 1003 age: 21 grade: 75.00 class: 1
+[2025-12-15 19:54:25] Insert Success: Student: David id: 1004 age: 20 grade: 85.00 class: 3
+[2025-12-15 19:54:25] Insert Success: Student: Eve id: 1005 age: 19 grade: 95.00 class: 2
+[2025-12-15 19:54:25] Delete 1 students.
